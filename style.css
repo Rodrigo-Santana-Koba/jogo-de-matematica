@@ -1,0 +1,259 @@
+body {
+    margin: 0;
+    height: 100vh;
+    
+    display: flex;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-align: center;
+    background-color: rgb(19, 182, 194);
+    padding-left: 20px;
+    padding-right: 20px;
+    align-items: center;
+    justify-content: center;
+     overflow: hidden;
+}
+
+#img1{
+    width: 600px;
+    height: auto;
+    border-radius: 20px;
+}
+#menu{
+    background-color: white;
+    border-radius: 30px;
+ 
+}
+.tela1{
+    align-items: center;
+    padding: 50px;
+    height: 550px;
+    width: 700px;
+    overflow: hidden;
+    justify-content: center;
+   
+ 
+}
+#escol{
+font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+font-size: 40px;
+padding: 10px;
+}
+#btn {
+    display:flex;
+    flex-direction:row; 
+    border-radius: 20px;
+    background-color: rgb(255, 255, 255);
+    height: 10%;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+.bt{
+    background-color: red;
+    color: rgb(42, 133, 156);
+    margin-left: 20px;
+    margin-right: 20px;
+    border: none;
+    border-radius: 20px;
+    width: 30%;
+    background-color: rgb(220, 238, 253);
+    font-size: 30px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    cursor: pointer;
+}
+.bt:hover {
+    background-color: rgb(108, 224, 233);
+    color: white;
+}
+#alerta{
+   
+    color: white;
+    height: 6%;
+    font-size: 25px;
+    border-radius: 40px;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+
+
+}
+#comeca{
+    margin-top: 12px;
+    border-radius: 20px;
+    color: white;
+    background-color: rgb(42, 133, 156);
+    border: none;
+    width: 30%;
+    height:  12%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    cursor: pointer;
+}
+#comeca:hover {
+    background-color: rgb(138, 249, 255);
+    color: white;
+}
+
+.tela2{
+    padding-left: 50px;
+    padding-right: 50px;
+
+    height: 500px;
+    width: 700px;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+    justify-items: center;
+    justify-content: center;
+}
+  
+
+#jogo{
+    background-color: white;
+    border-radius: 30px;
+    width: 800px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#difi{
+    height: 5%;
+}
+#operacao{
+    margin-top: 60px;
+    background-color:rgb(188, 245, 250);
+    height: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 100px;
+    border-radius: 50px;
+}
+#opcoes{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-top: auto;
+    height: 20%;
+}
+.bts2{
+    color: rgb(42, 133, 156);
+    margin-left: 20px;
+    margin-right: 20px;
+    border: none;
+    border-radius: 40px;
+    width: 30%;
+    background-color: rgb(220, 238, 253);
+    font-size: 30px;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    cursor: pointer;
+    height: 100%;
+    border: solid;
+    font-size: 40px;
+}
+.bts2:hover{
+    background-color:rgb(42, 133, 156);
+    color:rgb(220, 238, 253);
+    border-color: rgb(220, 238, 253);
+}
+#final{
+    margin-top: auto;
+    cursor: pointer;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display:flex;
+    flex-direction: row;
+    height: 8%;
+}
+#parar{
+    margin-top: auto;
+    color: white;
+    background-color: rgb(42, 133, 156);
+    border: none;
+    cursor: pointer;
+    width: 30%;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    border-radius: 20px;
+    font-size: 25px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#parar:hover {
+    background-color: rgb(138, 249, 255);
+    color: white;
+}
+#feed{
+    margin-top: 3%;
+    height: 10%;
+    align-items: center;
+    justify-content: center;
+    align-content: center;
+    font-size: 40PX;
+    border-radius: 20px;
+}
+#tela3{
+    height: 400px;
+    width: 600px;
+    overflow: hidden;
+    justify-content: center;
+    padding-top: 30PX; 
+}
+#telapontos{
+    background-color: white;
+    border-radius: 30px;
+    width: 600px;
+    height: 400px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+#txt{
+    background-color:rgb(42, 133, 156);
+    font-size: 50px;
+    width: 80%;
+    margin-top: auto;
+    justify-self: center;
+    border-radius: 30px;
+    height: 20%;
+    align-items: center;
+    padding-top: 7px;
+    color: white;
+}
+#valor{
+    height: 50%;
+    width: 70%;
+    justify-self: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    font-size: 190px;
+}
+#finalizar{
+    margin-top: 3%;
+    height: 13%;
+}
+#denovo{
+     margin-top: auto;
+    color: white;
+    background-color: rgb(42, 133, 156);
+    border: none;
+    cursor: pointer;
+    width: 40%;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    border-radius: 20px;
+    font-size: 30px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+#denovo:hover{
+    background-color: rgb(138, 249, 255);
+    color: white;
+}

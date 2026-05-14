@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="menu" >
+        <div class="tela1">
+            <img id="img1" src="img/01.jpg" alt="fotinho legal">
+         <div id="escol">
+            escolha sua dificuldade
+         </div>
+         <div id="btn">
+            <button  id="facil" class="bt" onclick="clicou(this)">Fácil</button>
+            <button  id="medio" class="bt" onclick="clicou(this)">Médio</button>
+            <button  id="dificil" class="bt" onclick="clicou(this)">Difícil</button>
+
+         </div>
+         <div id="alerta"></div>
+         <button id="comeca" onclick="comecar()">começar jogo</button>
+        </div> 
+
+
+
+
+
+    </section>
+    <section id="jogo" >
+        <div class="tela2">
+            
+             <div id="difi">dificuldade:</div>
+             <div id="operacao"> 5 x 5 = ?</div>
+            <div id="opcoes">
+                <button id="op1" class="bts2" onclick="verificar(this)"></button>
+                <button id="op2" class="bts2" onclick="verificar(this)"></button>
+                <button id="op3" class="bts2" onclick="verificar(this)"></button>
+                <button id="op4" class="bts2" onclick="verificar(this)"></button>
+             </div>
+             <div id="feed"></div>
+             <div id="final">
+                <button id="parar" onclick="placar()">ver pontos</button>
+             </div>
+             <div id="pontos">pontos : 0</div>
+        </div>
+    </section>
+    <section id="telapontos">
+        <div id="tela3">
+            <div id="txt"> sua pontuação foi de</div>
+            <div id="valor">80</div>
+            <div id="finalizar">
+                <button id="denovo" onclick="inicio()">voltar ao inicio</button>
+            </div>
+        </div>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
